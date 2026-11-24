@@ -2,5 +2,5 @@ Welcome to the campus-booking wiki!
 
 Data Model:
 
-<img width="1553" height="650" alt="grafik" src="https://github.com/user-attachments/assets/7d4a01f7-63ee-4746-8654-d02e38a12251" />
+<img width="2248" height="1636" alt="grafik" src="https://github.com/user-attachments/assets/636a598c-e802-47c7-93c5-c9e12dac669e" />
 
